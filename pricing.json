@@ -1,0 +1,44 @@
+{
+    "PromoEnabled":  true,
+    "Tiers":  [
+                  {
+                      "Id":  "basic_30d",
+                      "Name":  "🥉 Alap",
+                      "IsRecommended":  false,
+                      "SalePriceFt":  null,
+                      "DurationLabel":  "30 nap",
+                      "Subtitle":  "Élő OCR fordítás + alap hang",
+                      "RegularPriceFt":  990
+                  },
+                  {
+                      "Id":  "pro_7d",
+                      "Name":  "⚡ Hétvégi PRO",
+                      "IsRecommended":  false,
+                      "SalePriceFt":  null,
+                      "DurationLabel":  "7 nap",
+                      "Subtitle":  "Emberi hangok + WASAPI + Profilok",
+                      "RegularPriceFt":  990
+                  },
+                  {
+                      "Id":  "pro_30d",
+                      "Name":  "💎 PRO",
+                      "IsRecommended":  true,
+                      "SalePriceFt":  1990,
+                      "DurationLabel":  "30 nap",
+                      "Subtitle":  "Emberi hangok (0% GPU) + WASAPI + Profilok",
+                      "RegularPriceFt":  2990
+                  },
+                  {
+                      "Id":  "vip_30d",
+                      "Name":  "👑 VIP",
+                      "IsRecommended":  false,
+                      "SalePriceFt":  3490,
+                      "DurationLabel":  "30 nap",
+                      "Subtitle":  "Direkt Magyar + Hangcsere + Klón + API",
+                      "RegularPriceFt":  4990
+                  }
+              ],
+    "PromoEndsUtc":  "2027-01-03T22:59:59Z",
+    "PromoTitle":  "🎄 Bevezető Beta Akció!",
+    "UpdatedUtc":  "2026-12-26T19:04:14Z"
+}
